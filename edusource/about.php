@@ -1,26 +1,37 @@
-<?php include("includes/header.php"); ?>
+<?php
 
-<main>
+require_once __DIR__.'/includes/functions.php';
 
-    <section class="section">
+include __DIR__.'/includes/header.php';
 
-        <div class="container">
+?>
 
-            <div class="section-heading">
+<main class="container section">
 
-                <h1>About Us</h1>
+    <h1>About Us</h1>
 
-                <p>
-                    Learn more about EduSource Jamaica.
-                </p>
+    <p>
+        EduSource Jamaica provides digital teaching
+        resources including notes, worksheets
+        and tutorials.
+    </p>
 
-            </div>
+    <p>
+        We aim to help educators find organized
+        teaching materials and support learners.
+    </p>
 
-        </div>
+    <h2>Our Mission</h2>
 
-    </section>
+    <p>
+        Make educational resources convenient
+        to discover and access.
+    </p>
+
+    <a class="btn" href="resources.php">
+        Browse Resources
+    </a>
 
 </main>
 
-<?php include("includes/footer.php"); ?>
-
+<?php include __DIR__.'/includes/footer.php'; ?>
