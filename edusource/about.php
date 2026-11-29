@@ -17,7 +17,7 @@ include __DIR__.'/includes/header.php';
     </p>
 
     <p>
-        We aim to help educators find organized
+        Our aim is to help educators find organized
         teaching materials and support learners.
     </p>
 
